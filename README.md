@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Philipo Racoma 👋
+# Hi, I'm Philipo Racoma
 
 **BS Information Technology student · College of Computer Studies, University of Cebu – Main Campus**
 
@@ -11,7 +11,7 @@ to marketplaces for local professionals in Cebu.
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -47,9 +47,9 @@ to marketplaces for local professionals in Cebu.
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
-### 🩺 [My Care](https://github.com/PHILIPORACOMA/My-Care)
+### [My Care](https://github.com/PHILIPORACOMA/My-Care)
 *Capstone project: offline-first health triage for geographically isolated areas*
 
 A Progressive Web App that runs symptom triage entirely on the patient's phone, with no
@@ -63,7 +63,7 @@ built to run on low-end phones and sends de-identified barangay data to local he
 
 ---
 
-### 💇 [Gara](https://github.com/PHILIPORACOMA/Gara)
+### [Gara](https://github.com/PHILIPORACOMA/Gara)
 *Discovery platform for hair, nail and makeup professionals in Cebu City*
 
 Customers search verified professionals by service, area, date and price. They compare
@@ -75,7 +75,7 @@ contacts. Admins verify professionals and track platform metrics.
 
 ---
 
-### 🔐 [Angular + Node.js Auth System](https://github.com/PHILIPORACOMA/ipt-2026-frontend)
+### [Angular + Node.js Auth System](https://github.com/PHILIPORACOMA/ipt-2026-frontend)
 *Full-stack authentication with role-based access control* ·
 [Live demo](https://ipt-2026-frontend-eta.vercel.app) ·
 [API docs](https://node-mysql-api-yes5.onrender.com/api-docs)
@@ -88,7 +88,7 @@ admin/user roles. Angular 21 frontend with HTTP interceptors, backed by a
 
 ---
 
-### 🖥️ [CCS Sit-in Monitoring System](https://github.com/PHILIPORACOMA/SYSARCH)
+### [CCS Sit-in Monitoring System](https://github.com/PHILIPORACOMA/SYSARCH)
 *Lab sit-in management for the College of Computer Studies*
 
 Students register and log lab sit-in sessions. Admins manage and export sit-in records
@@ -98,7 +98,7 @@ and see a student leaderboard on their dashboard.
 
 ---
 
-### 🗂️ [TypeScript CRUD API](https://github.com/PHILIPORACOMA/typescript-crud-api)
+### [TypeScript CRUD API](https://github.com/PHILIPORACOMA/typescript-crud-api)
 *Role-based employee and request management*
 
 Full-stack app with authentication, admin/user roles, employee management and request
@@ -108,7 +108,7 @@ tracking, on a typed Express + Sequelize backend with Joi validation.
 
 ---
 
-### 📁 More projects
+### More projects
 
 | Project | Description |
 | --- | --- |
@@ -120,7 +120,7 @@ tracking, on a typed Express + Sequelize backend with Joi validation.
 ---
 
 <!--
-## 📫 Contact
+## Contact
 Add your links here, for example:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:you@example.com)
